@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Review Sentiment Analysis</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎬 Movie Review Sentiment Analyzer</h1>
+
+        <form method="POST">
+            <textarea name="review" placeholder="Type your movie review here..." required>{{ review }}</textarea>
+            <button type="submit">Analyze Sentiment</button>
+        </form>
+
+        {% if result %}
+            <div class="result-box">
+                <h2>Result: {{ result }}</h2>
+                <p>Confidence: {{ prob }}</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
